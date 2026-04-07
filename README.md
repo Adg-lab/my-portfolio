@@ -1,6 +1,6 @@
 # Tobiloba Adegbola - Portfolio Website
 
-A clean, professional portfolio website showcasing your skills as a system designer and project manager.
+my clean, professional portfolio website showcasing my skills as a system designer and project manager.
 
 ## 📁 Project Structure
 
@@ -21,7 +21,7 @@ my portfolio/
 ✅ **About Section** - Highlights your focus areas (Learning, Working On, Exploring, Interests)
 ✅ **Tech Stack** - Visual showcase of your technical skills and tools
 ✅ **Projects** - Featured projects with descriptions and tags
-✅ **GitHub Stats** - Link to your GitHub profile
+✅ **GitHub Stats** - Link to my GitHub profile
 ✅ **Connect Section** - Multiple social media and contact options
 ✅ **Smooth Animations** - Scroll-triggered animations and hover effects
 
@@ -60,17 +60,17 @@ In `index.html`, find the "Featured Projects" section and modify the project car
 - Add more project cards as needed
 
 #### 4. **Modify Tech Stack**
-Add or remove technology items in the Tech Stack section. Keep the Font Awesome icon names consistent.
+Add or remove technology items in the Tech Stack section. Kept the Font Awesome icon names consistent.
 
 ## 🎯 Customization Tips
 
 ### Add Your Profile Picture
-Add this to the hero section in `index.html`:
+Added this to the hero section in `index.html`:
 ```html
 <img src="your-photo.jpg" alt="Your Name" class="profile-pic">
 ```
 
-Then add this CSS to `styles.css`:
+Then added this CSS to `styles.css`:
 ```css
 .profile-pic {
     width: 150px;
@@ -133,14 +133,3 @@ Uses system fonts (Segoe UI) for optimal performance
 - Add links to live demos or GitHub repos if available
 - Consider adding a blog section for technical writing
 - Track your portfolio analytics if deployed online
-
-## 📞 Support
-
-For customization help or if you want to add features:
-- Refer to the inline comments in the code
-- Check Font Awesome documentation for available icons
-- Experiment with CSS variables for quick theme changes
-
----
-
-**Good luck with your portfolio! Remember to update it as you grow and learn new skills.** 🚀
